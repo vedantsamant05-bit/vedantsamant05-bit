@@ -35,6 +35,6 @@
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vedantsamant05-bit&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true" height="160" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=vedantsamant05-bit&show_icons=true&hide_border=true&theme=transparent" height="160" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedantsamant05-bit&layout=compact&hide_border=true&theme=transparent" height="160" alt="Top languages"/>
 </p>
